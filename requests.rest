@@ -1,0 +1,28 @@
+### CREATE EVENT
+POST http://localhost:4000/events
+Content-Type: application/json
+
+{
+  "description": "Show exemplo",
+  "type": 1,
+  "date": "2025-04-22T20:00:00Z",
+  "startSales": "2025-01-01T00:00:00Z",
+  "endSales": "2025-04-20T23:59:00Z",
+  "price": 150.0
+}
+
+### GET ALL EVENTS
+GET http://localhost:4000/events
+
+### CREATE SALE
+POST http://localhost:4000/sales
+Content-Type: application/json
+
+{
+  "user_id": "00000000-0000-0000-0000-000000000000",
+  "event_id": "PASTE_EVENT_ID_HERE",
+  "saleStatus": 0
+}
+
+### GET ALL SALES
+GET http://localhost:4000/sales
